@@ -1,0 +1,172 @@
+{
+  "subnet": "fd00:beef:1::/126",
+  "hosts": [
+    {
+      "ipv6": "fd00:beef:1::",
+      "services": [
+        {
+          "nse_data": null,
+          "port": 22,
+          "protocol": "tcp",
+          "service": "ssh",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 80,
+          "protocol": "tcp",
+          "service": "http",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "tcp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "udp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 443,
+          "protocol": "tcp",
+          "service": "https",
+          "version": null
+        }
+      ]
+    },
+    {
+      "ipv6": "fd00:beef:1::1",
+      "services": [
+        {
+          "nse_data": {
+            "algorithms": "\n  kex_algorithms: (3)\n      curve25519-sha256\n      curve25519-sha256@libssh.org\n      sntrup761x25519-sha512@openssh.com\n  server_host_key_algorithms: (1)\n      ssh-ed25519\n  encryption_algorithms: (1)\n      chacha20-poly1305@openssh.com\n  mac_algorithms: (1)\n      hmac-sha2-256\n  compression_algorithms: (1)\n      none",
+            "fingerprint-strings": "\n  NULL: \n    SSH-2.0-tinyssh_20230101-1 yeLUxiKR"
+          },
+          "port": 22,
+          "protocol": "tcp",
+          "service": "ssh",
+          "version": null
+        },
+        {
+          "nse_data": {
+            "server": "SimpleHTTP/0.6 Python/3.11.2",
+            "title": "Directory listing for /",
+            "headers": "\n  Server: SimpleHTTP/0.6 Python/3.11.2\n  Date: Wed, 11 Feb 2026 11:43:27 GMT\n  Content-type: text/html; charset=utf-8\n  Content-Length: 1954\n  \n  (Request type: HEAD)\n"
+          },
+          "port": 80,
+          "protocol": "tcp",
+          "service": "http",
+          "version": "0.6"
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "tcp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "udp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 443,
+          "protocol": "tcp",
+          "service": "https",
+          "version": null
+        }
+      ]
+    },
+    {
+      "ipv6": "fd00:beef:1::2",
+      "services": [
+        {
+          "nse_data": null,
+          "port": 22,
+          "protocol": "tcp",
+          "service": "ssh",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 80,
+          "protocol": "tcp",
+          "service": "http",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "tcp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "udp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 443,
+          "protocol": "tcp",
+          "service": "https",
+          "version": null
+        }
+      ]
+    },
+    {
+      "ipv6": "fd00:beef:1::3",
+      "services": [
+        {
+          "nse_data": null,
+          "port": 22,
+          "protocol": "tcp",
+          "service": "ssh",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 80,
+          "protocol": "tcp",
+          "service": "http",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "tcp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "udp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 443,
+          "protocol": "tcp",
+          "service": "https",
+          "version": null
+        }
+      ]
+    }
+  ]
+}

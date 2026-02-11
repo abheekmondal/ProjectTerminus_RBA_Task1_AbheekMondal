@@ -1,0 +1,195 @@
+{
+  "subnet": "2404:6800:4002:80a::200e/126",
+  "hosts": [
+    {
+      "ipv6": "2404:6800:4002:80a::200c",
+      "services": [
+        {
+          "nse_data": null,
+          "port": 22,
+          "protocol": "tcp",
+          "service": "ssh",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 80,
+          "protocol": "tcp",
+          "service": "http",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "tcp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "udp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 443,
+          "protocol": "tcp",
+          "service": "https",
+          "version": null
+        }
+      ]
+    },
+    {
+      "ipv6": "2404:6800:4002:80a::200d",
+      "services": [
+        {
+          "nse_data": null,
+          "port": 22,
+          "protocol": "tcp",
+          "service": "ssh",
+          "version": null
+        },
+        {
+          "nse_data": {
+            "headers": "\n  Content-Type: text/html; charset=UTF-8\n  Referrer-Policy: no-referrer\n  Content-Length: 1561\n  Date: Wed, 11 Feb 2026 11:48:28 GMT\n  Connection: close\n  \n  (Request type: GET)\n",
+            "server": "gws",
+            "fingerprint-strings": "\n  GetRequest: \n    HTTP/1.0 200 OK\n    Date: Wed, 11 Feb 2026 11:47:28 GMT\n    Expires: -1\n    Cache-Control: private, max-age=0\n    Content-Type: text/html; charset=ISO-8859-1\n    Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-ngO5PvwYMZ8Pe5RsZfrJMw' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\n    Reporting-Endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=UGyMab3CLJ3U1sQP1dytyAo&cad=crash&error=Page%20Crash&jsel=1\"\n    P3P: CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\"\n    Server: gws\n    X-XSS-Protection: 0\n    X-Frame-Options: SAMEORIGIN\n    Set-Cookie: __Secure-STRP=AD6DogutQNEcOXYGh_cgu7uG1ODXjrfx6-9ub8a584DbBpnlJvtO33D2VMCQdiq-4HOjw8EvxUgnReeA9VISYCymkBk4sGE73504; expires=Wed, 11-Feb-2026 11:52:28 GMT; path=/; domain=.google.com; Secure; SameSite=strict\n    Set-Cookie: AEC=Aa\n  HTTPOptions: \n    HTTP/1.0 405 Method Not Allowed\n    Content-Type: text/html; charset=UTF-8\n    Referrer-Policy: no-referrer\n    Content-Length: 1592\n    Date: Wed, 11 Feb 2026 11:47:29 GMT\n    <!DOCTYPE html>\n    <html lang=en>\n    <meta charset=utf-8>\n    <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n    <title>Error 405 (Method Not Allowed)!!1</title>\n    <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding",
+            "title": "Error 404 (Not Found)!!1"
+          },
+          "port": 80,
+          "protocol": "tcp",
+          "service": "http",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "tcp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "udp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": {
+            "server": "gws",
+            "headers": "\n  Content-Type: text/html; charset=UTF-8\n  Referrer-Policy: no-referrer\n  Content-Length: 1561\n  Date: Wed, 11 Feb 2026 11:48:28 GMT\n  Alt-Svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000\n  Connection: close\n  \n  (Request type: GET)\n",
+            "title": "Error 404 (Not Found)!!1",
+            "fingerprint-strings": "\n  GetRequest: \n    HTTP/1.0 200 OK\n    Date: Wed, 11 Feb 2026 11:47:34 GMT\n    Expires: -1\n    Cache-Control: private, max-age=0\n    Content-Type: text/html; charset=ISO-8859-1\n    Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-BvOLN0ARjg5xdIouVj-GnQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\n    Reporting-Endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=VmyMaZSnLoLv1sQP5YL1mQI&cad=crash&error=Page%20Crash&jsel=1\"\n    Accept-CH: Sec-CH-Prefers-Color-Scheme\n    P3P: CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\"\n    Server: gws\n    X-XSS-Protection: 0\n    X-Frame-Options: SAMEORIGIN\n    Set-Cookie: __Secure-STRP=AD6DoguGuzsdTOzFpBnw5s7yNogpK-xW2B4uuc_Bua0uFbsVVFCJEgtwDYU0okTY4M5y2VI7i3Uivf5nzEWqyLkCg4V60yRuqZAp; expires=Wed, 11-Feb-2026 11:52:34 GMT; path=/; domain=.google.com; Sec"
+          },
+          "port": 443,
+          "protocol": "tcp",
+          "service": "https",
+          "version": null
+        }
+      ]
+    },
+    {
+      "ipv6": "2404:6800:4002:80a::200e",
+      "services": [
+        {
+          "nse_data": null,
+          "port": 22,
+          "protocol": "tcp",
+          "service": "ssh",
+          "version": null
+        },
+        {
+          "nse_data": {
+            "title": "Error 404 (Not Found)!!1",
+            "headers": "\n  Content-Type: text/html; charset=UTF-8\n  Referrer-Policy: no-referrer\n  Content-Length: 1561\n  Date: Wed, 11 Feb 2026 11:49:48 GMT\n  Connection: close\n  \n  (Request type: GET)\n",
+            "server": "gws",
+            "fingerprint-strings": "\n  GetRequest: \n    HTTP/1.0 200 OK\n    Date: Wed, 11 Feb 2026 11:48:49 GMT\n    Expires: -1\n    Cache-Control: private, max-age=0\n    Content-Type: text/html; charset=ISO-8859-1\n    Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-gPJRTkCopSUJVkhlVdcDFQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\n    Reporting-Endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=oWyMaYSyCdfV1sQPwviy2AI&cad=crash&error=Page%20Crash&jsel=1\"\n    P3P: CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\"\n    Server: gws\n    X-XSS-Protection: 0\n    X-Frame-Options: SAMEORIGIN\n    Set-Cookie: __Secure-STRP=AD6DogtCOUk-hpo_X5Zv3jrr9v2p2sNpgICxX4Zx4qQpjkYlzBr-CsHzUebQ2k3YfxzSrHsbGJy2TpsUu1k4e92DkUPaJ5PR0w; expires=Wed, 11-Feb-2026 11:53:49 GMT; path=/; domain=.google.com; Secure; SameSite=strict\n    Set-Cookie: AEC=AaJm\n  HTTPOptions: \n    HTTP/1.0 405 Method Not Allowed\n    Content-Type: text/html; charset=UTF-8\n    Referrer-Policy: no-referrer\n    Content-Length: 1592\n    Date: Wed, 11 Feb 2026 11:48:49 GMT\n    <!DOCTYPE html>\n    <html lang=en>\n    <meta charset=utf-8>\n    <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n    <title>Error 405 (Method Not Allowed)!!1</title>\n    <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding"
+          },
+          "port": 80,
+          "protocol": "tcp",
+          "service": "http",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "tcp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "udp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": {
+            "title": "Error 404 (Not Found)!!1",
+            "server": "gws",
+            "fingerprint-strings": "\n  GetRequest: \n    HTTP/1.0 200 OK\n    Date: Wed, 11 Feb 2026 11:48:55 GMT\n    Expires: -1\n    Cache-Control: private, max-age=0\n    Content-Type: text/html; charset=ISO-8859-1\n    Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-OsHhNHIb7KpWF1QQslqFkA' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\n    Reporting-Endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=p2yMaeyIDM3z1sQPqpm1gQ4&cad=crash&error=Page%20Crash&jsel=1\"\n    Accept-CH: Sec-CH-Prefers-Color-Scheme\n    P3P: CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\"\n    Server: gws\n    X-XSS-Protection: 0\n    X-Frame-Options: SAMEORIGIN\n    Set-Cookie: __Secure-STRP=AD6Dogv1ijyBKLbLrNvorPgTAZJWJzjxbv1M9Moyqv8mrQzLGbYMRC7I8eUM15VFRH0-ZIfDmP5K-_WEtVpbNXxe6w4Y4c_cEA; expires=Wed, 11-Feb-2026 11:53:55 GMT; path=/; domain=.google.com; Secur",
+            "headers": "\n  Content-Type: text/html; charset=UTF-8\n  Referrer-Policy: no-referrer\n  Content-Length: 1561\n  Date: Wed, 11 Feb 2026 11:49:48 GMT\n  Alt-Svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000\n  Connection: close\n  \n  (Request type: GET)\n"
+          },
+          "port": 443,
+          "protocol": "tcp",
+          "service": "https",
+          "version": null
+        }
+      ]
+    },
+    {
+      "ipv6": "2404:6800:4002:80a::200f",
+      "services": [
+        {
+          "nse_data": null,
+          "port": 22,
+          "protocol": "tcp",
+          "service": "ssh",
+          "version": null
+        },
+        {
+          "nse_data": {
+            "headers": "\n  Content-Type: text/html; charset=UTF-8\n  Referrer-Policy: no-referrer\n  Content-Length: 1561\n  Date: Wed, 11 Feb 2026 11:51:09 GMT\n  Connection: close\n  \n  (Request type: GET)\n",
+            "server": "gws",
+            "fingerprint-strings": "\n  GetRequest: \n    HTTP/1.0 200 OK\n    Date: Wed, 11 Feb 2026 11:50:09 GMT\n    Expires: -1\n    Cache-Control: private, max-age=0\n    Content-Type: text/html; charset=ISO-8859-1\n    Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-SNegDdffsIOjxSq-3ShlSQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\n    Reporting-Endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=8WyMafeZL6_U1sQPzsvEsAg&cad=crash&error=Page%20Crash&jsel=1\"\n    P3P: CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\"\n    Server: gws\n    X-XSS-Protection: 0\n    X-Frame-Options: SAMEORIGIN\n    Set-Cookie: __Secure-STRP=AD6DogvFF6Cs0UavoraSXe9PDNOW578Ujd4Fh3aBDyenu4amDH3FV8KuVo5FllKZorRSdZgmxQLKqRd0zDH4ifFvoymX7iwHJWum; expires=Wed, 11-Feb-2026 11:55:09 GMT; path=/; domain=.google.com; Secure; SameSite=strict\n    Set-Cookie: AEC=Aa\n  HTTPOptions: \n    HTTP/1.0 405 Method Not Allowed\n    Content-Type: text/html; charset=UTF-8\n    Referrer-Policy: no-referrer\n    Content-Length: 1592\n    Date: Wed, 11 Feb 2026 11:50:10 GMT\n    <!DOCTYPE html>\n    <html lang=en>\n    <meta charset=utf-8>\n    <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n    <title>Error 405 (Method Not Allowed)!!1</title>\n    <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding",
+            "title": "Error 404 (Not Found)!!1"
+          },
+          "port": 80,
+          "protocol": "tcp",
+          "service": "http",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "tcp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": null,
+          "port": 161,
+          "protocol": "udp",
+          "service": "snmp",
+          "version": null
+        },
+        {
+          "nse_data": {
+            "headers": "\n  Content-Type: text/html; charset=UTF-8\n  Referrer-Policy: no-referrer\n  Content-Length: 1561\n  Date: Wed, 11 Feb 2026 11:51:09 GMT\n  Alt-Svc: h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000\n  Connection: close\n  \n  (Request type: GET)\n",
+            "server": "gws",
+            "fingerprint-strings": "\n  GetRequest: \n    HTTP/1.0 200 OK\n    Date: Wed, 11 Feb 2026 11:50:15 GMT\n    Expires: -1\n    Cache-Control: private, max-age=0\n    Content-Type: text/html; charset=ISO-8859-1\n    Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-ndJhQFg6SJwuIeC0gFgKow' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp\n    Reporting-Endpoints: default=\"//www.google.com/httpservice/retry/jserror?ei=92yMaaShMbrV1sQPpeW-gQs&cad=crash&error=Page%20Crash&jsel=1\"\n    Accept-CH: Sec-CH-Prefers-Color-Scheme\n    P3P: CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\"\n    Server: gws\n    X-XSS-Protection: 0\n    X-Frame-Options: SAMEORIGIN\n    Set-Cookie: __Secure-STRP=AD6DogsazzWjbkUHrYBOwxdyHxXouznUJJry7VxlV-uRYKtRdatBtfsTq99k38qVZSVjOUE3XJoIxeOGj-kcpJwxZ7RqecPbj6UY; expires=Wed, 11-Feb-2026 11:55:15 GMT; path=/; domain=.google.com; Sec",
+            "title": "Error 404 (Not Found)!!1"
+          },
+          "port": 443,
+          "protocol": "tcp",
+          "service": "https",
+          "version": null
+        }
+      ]
+    }
+  ]
+}
